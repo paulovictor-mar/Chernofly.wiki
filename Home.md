@@ -6,10 +6,10 @@ Nome: Raul pena pereira                                                        t
 
 ### Diagrama de sequencia:
 
-[Imgur](https://i.imgur.com/qyElkHA.png)
+<a href="https://imgur.com/qyElkHA"><img src="https://i.imgur.com/qyElkHA.png" title="source: imgur.com" /></a>
 
 ### Diagrama de classes de projeto:
 
-[Imgur](https://i.imgur.com/IMEoFtC.png)
+<a href="https://imgur.com/IMEoFtC"><img src="https://i.imgur.com/IMEoFtC.png" title="source: imgur.com" /></a>
 
 ------------------------------------------------------------------------------------------------------------------------------------------------
